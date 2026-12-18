@@ -4,20 +4,21 @@
     "url": "https://$API_URL/health",
     "icon": "https://icons.duckduckgo.com/ip3/$api_url.ico",
     "slug": "rest-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 1029,
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
+    "time": 1030,
     "timeDay": 787,
-    "timeWeek": 7514,
-    "timeMonth": 2547,
+    "timeWeek": 8489,
+    "timeMonth": 2603,
     "timeYear": 1117,
     "dailyMinutesDown": {
       "2026-08-15": 43,
-      "2026-08-25": 35
+      "2026-08-25": 35,
+      "2026-12-18": 10
     }
   },
   {
@@ -25,19 +26,20 @@
     "url": "https://$API_URL/docs/",
     "icon": "https://icons.duckduckgo.com/ip3/$api_url.ico",
     "slug": "developer-docs",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
     "time": 261,
     "timeDay": 510,
-    "timeWeek": 508,
-    "timeMonth": 423,
+    "timeWeek": 537,
+    "timeMonth": 426,
     "timeYear": 309,
     "dailyMinutesDown": {
-      "2026-08-15": 41
+      "2026-08-15": 41,
+      "2026-12-18": 5
     }
   },
   {
@@ -45,18 +47,20 @@
     "url": "https://qs.$API_URL/health",
     "icon": "https://icons.duckduckgo.com/ip3/qs.$api_url.ico",
     "slug": "qs-rest-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 850,
+    "time": 851,
     "timeDay": 707,
-    "timeWeek": 3944,
-    "timeMonth": 1555,
+    "timeWeek": 4428,
+    "timeMonth": 1584,
     "timeYear": 872,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-18": 0
+    }
   },
   {
     "name": "Website",
@@ -71,8 +75,8 @@
     "uptimeYear": "99.96%",
     "time": 2065,
     "timeDay": 1797,
-    "timeWeek": 1757,
-    "timeMonth": 2496,
+    "timeWeek": 1788,
+    "timeMonth": 2519,
     "timeYear": 1935,
     "dailyMinutesDown": {
       "2026-01-29": 52,
